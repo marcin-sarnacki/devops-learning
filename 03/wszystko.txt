@@ -1,0 +1,4 @@
+ls: cannot access 'nieistniejacy-katalog': No such file or directory
+test-cudzyslowy:
+ls test
+moje pliki
