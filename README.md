@@ -1,50 +1,76 @@
-# LearnIT DevOps
+# DevOps – kurs praktyczny
 
-My personal DevOps learning journey. This repository contains practical exercises, notes, experiments, and projects created during my learning process.
+Repozytorium zawiera materiały, ćwiczenia, notatki i zadania realizowane podczas nauki DevOps. Celem jest zdobywanie wiedzy poprzez praktyczne eksperymenty i samodzielną pracę.
 
-## Learning progress
+## Program nauki
 
-### Lesson 01 – Introduction to DevOps
-- DevOps philosophy and principles.
+### Lekcja 01 – Wprowadzenie do DevOps
+- Filozofia i podstawowe zasady DevOps.
 
-### Lesson 02 – Linux Fundamentals
-- Linux filesystem structure.
-- Exploring system directories and configuration files.
-- Working with system logs and processes.
+### Lekcja 02 – Podstawy Linux
+- Struktura systemu plików.
+- Katalogi systemowe i pliki konfiguracyjne.
+- Logi systemowe i procesy.
 
-### Lesson 03 – Bash and Shell
-- Identifying commands using `type`, `command -v`, and `which`.
-- Understanding aliases, builtins, and executable files.
-- Quoting, spaces, and special characters in Bash.
-- Redirecting standard output (`stdout`) and standard error (`stderr`).
+### Lekcja 03 – Bash i powłoka
+- Polecenia, aliasy i wbudowane funkcje powłoki.
+- Cudzysłowy i znaki specjalne.
+- Przekierowania stdout i stderr.
 
-## Repository structure
+### Lekcja 04 – Systemd i zarządzanie usługami
+- Zarządzanie usługami systemowymi.
+- Pliki jednostek systemd.
+- Sygnały i automatyczne restartowanie usług.
+- Limity zasobów i zabezpieczenia usług.
 
-| Folder | Description |
-|--------|-------------|
-| `01/` | Introduction to DevOps |
-| `02/` | Linux fundamentals and filesystem exploration |
-| `03/` | Bash, shell commands, quoting, and redirection |
+### Lekcja 05 – Sieci komputerowe
+- Adresacja IPv4 i maski podsieci.
+- Podział sieci na podsieci.
+- DNS, DHCP i podstawowe protokoły sieciowe.
+- Proxy i CORS.
 
-## Technologies and tools
+### Lekcja 06 – Diagnostyka DNS i domen
+- Rozwiązywanie nazw DNS.
+- Rekordy DNS i MX.
+- Diagnostyka HTTP i HTTPS.
+- Analiza odpowiedzi serwerów.
 
-- Linux (Debian)
+### Lekcja 07 – Zadania praktyczne
+- Materiały i dokumentacja z zajęć.
+
+## Struktura repozytorium
+
+| Katalog | Zawartość |
+|---|---|
+| `lekcja-01/` | Wprowadzenie do DevOps |
+| `lekcja-02/` | Podstawy Linux |
+| `lekcja-03/` | Bash i powłoka |
+| `lekcja-04/` | Systemd i usługi |
+| `lekcja-05/` | Sieci komputerowe |
+| `lekcja-06/` | Diagnostyka DNS |
+| `lekcja-07/` | Zadania praktyczne |
+| `docs/` | Dodatkowa dokumentacja |
+
+## Wykorzystywane technologie i narzędzia
+
+- Debian Linux
 - Bash
-- Git
-- GitHub
+- Git i GitHub
+- VirtualBox
+- SSH
 - Docker
-- CI/CD
 - Kubernetes
 
-## Learning goals
+## Cele nauki
 
-- Improve Linux administration skills.
-- Understand Bash and command-line automation.
-- Learn Git and version control workflows.
-- Understand containers and Docker.
-- Learn CI/CD pipelines.
-- Explore Kubernetes and container orchestration.
+- Administracja systemem Linux.
+- Obsługa powłoki Bash.
+- Zarządzanie usługami i procesami.
+- Podstawy sieci komputerowych i DNS.
+- Kontrola wersji z wykorzystaniem Git.
+- Nauka Dockera i Kubernetes.
+- Poznanie procesów CI/CD.
 
-## Approach
+## Sposób nauki
 
-Learning by doing: every topic is supported by practical exercises, experiments, documentation, and hands-on projects.
+Nauka opiera się na praktycznych ćwiczeniach, eksperymentach, analizowaniu wyników poleceń oraz dokumentowaniu zdobytej wiedzy.
