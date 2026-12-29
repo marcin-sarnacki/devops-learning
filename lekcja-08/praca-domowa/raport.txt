@@ -1,0 +1,34 @@
+#1. Ilość żądań:
+30
+POLECENIE:
+echo "#1. Ilość żądań:" | tee -a praca-domowa/raport.txt ; cat dane/serwer-access.log | wc -l | tee -a praca-domowa/raport.txt
+POLECENIE: 
+echo "#1. Ilość żądań:" | tee -a praca-domowa/raport.txt ; cat dane/serwer-access.log | wc -l | tee -a praca-domowa/raport.txt
+#2. Jaki jest rozkład kodów odpowiedzi:
+     15 200
+      1 304
+      4 401
+      3 404
+      7 500
+POLECENIE: 
+echo '#2. Jaki jest rozkład kodów odpowiedzi:' | tee -a praca-domowa/raport.txt; awk '{print $9}' dane/serwer-access.log | sort | uniq -c | tee -a praca-domowa/raport.txt
+#3 pięć najpopularniejszych zasobów:
+      7 /api/platnosc/potwierdz
+      4 /index.html
+      4 /api/koszyk
+      4 /admin/login
+      3 /katalog/buty
+POLECENIE:
+echo '#3 pięć najpopularniejszych zasobów:' | tee -a praca-domowa/raport.txt; awk '{print $7}' dane/serwer-access.log | sort | uniq -c | sort -rn | head -5 | tee -a praca-domowa/raport.txt
+#4 pięciu najaktywniejszych klientów:
+      7 10.0.3.14
+      5 10.0.3.88
+      5 10.0.3.27
+      4 203.0.113.9
+      4 10.0.3.51
+POLECENIE:
+echo '#4 pięciu najaktywniejszych klientów:' | tee -a praca-domowa/raport.txt; awk '{print $1}' dane/serwer-access.log | sort | uniq -c | sort -rn | head -5 | tee -a praca-domowa/raport.txt
+#5 łączny ruch w kilobajtach:
+101231
+POLECENIE:
+echo '#5 łączny ruch w kilobajtach:' | tee -a praca-domowa/raport.txt; awk '{suma += $10} END {print suma}' dane/serwer-access.log |  tee -a praca-domowa/raport.txt
